@@ -486,12 +486,12 @@ The same request from VLAN10 or VLAN60 is denied when traffic reaches the outbou
 
 The table documents the intended acceptance criteria. Actual pass/fail results should be recorded after testing the completed Packet Tracer project; no CLI output or test results were supplied with the reference topology.
 
-| Test scenario | Expected result | Status |
-|---|---|---|
+| Test scenario | Expected result |
+|---|---|
 | Clients obtain DHCP addresses and DNS settings | Correct network settings | 
 | Same-VLAN and inter-VLAN connectivity | Successful ping | 
 | Directly connected backbone links | Successful ping | 
-| OSPF neighbor relationships | FULL | Not recorded |
+| OSPF neighbor relationships | FULL | 
 | Remote VLAN routes | Present in routing tables | 
 | All clients reach both servers before ACL | Allowed |
 | DNS resolution and HTTP before ACL | Successful | 
