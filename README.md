@@ -524,4 +524,4 @@ This lab brings together the major components of a routed and switched network: 
 
 - **Lab scenario and reference topology:** AgunaCourse — Cisco CCNA 200-301 Superlab 1.
 - **Documentation:** Representative implementation and verification plan for Cisco Packet Tracer.
-- **Technical reference:** [Cisco Catalyst 3560 VLAN Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3560/software/release/15-0_2_se/configuration/guide/scg3560/swvlan.html), [Cisco Catalyst 3560 Interface Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3560/software/release/15-0_2_se/configuration/guide/scg3560/swint.html).
+
