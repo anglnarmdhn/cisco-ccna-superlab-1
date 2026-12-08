@@ -488,17 +488,17 @@ The table documents the intended acceptance criteria. Actual pass/fail results s
 
 | Test scenario | Expected result | Status |
 |---|---|---|
-| Clients obtain DHCP addresses and DNS settings | Correct network settings | Not recorded |
-| Same-VLAN and inter-VLAN connectivity | Successful ping | Not recorded |
-| Directly connected backbone links | Successful ping | Not recorded |
+| Clients obtain DHCP addresses and DNS settings | Correct network settings | 
+| Same-VLAN and inter-VLAN connectivity | Successful ping | 
+| Directly connected backbone links | Successful ping | 
 | OSPF neighbor relationships | FULL | Not recorded |
-| Remote VLAN routes | Present in routing tables | Not recorded |
-| All clients reach both servers before ACL | Allowed | Not recorded |
-| DNS resolution and HTTP before ACL | Successful | Not recorded |
-| VLAN10 → DNS and web servers after ACL | Denied | Not recorded |
-| VLAN60 → DNS and web servers after ACL | Denied | Not recorded |
-| Other client VLANs → DNS and web servers | Allowed | Not recorded |
-| VLAN10 and VLAN60 → other client VLANs | Allowed | Not recorded |
+| Remote VLAN routes | Present in routing tables | 
+| All clients reach both servers before ACL | Allowed |
+| DNS resolution and HTTP before ACL | Successful | 
+| VLAN10 → DNS and web servers after ACL | Denied | 
+| VLAN60 → DNS and web servers after ACL | Denied |
+| Other client VLANs → DNS and web servers | Allowed | 
+| VLAN10 and VLAN60 → other client VLANs | Allowed |
 
 Useful troubleshooting commands:
 
