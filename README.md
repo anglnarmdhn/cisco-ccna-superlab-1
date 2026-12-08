@@ -12,9 +12,7 @@ This README focuses on representative configuration examples rather than duplica
 
 ## 2. Network Topology
 
-![Cisco CCNA Superlab 1 topology](topology.png)
-
-*Reference topology from the lab instructions; link indicators in this image are not evidence of the final operational state.*
+<img width="1633" height="963" alt="image" src="https://github.com/user-attachments/assets/7b88cd04-cee1-49e2-8b6c-feca81c25025" />
 
 | Network segment | Devices | VLANs | Routing method |
 |---|---|---|---|
